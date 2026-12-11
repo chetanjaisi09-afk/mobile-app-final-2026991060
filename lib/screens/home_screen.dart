@@ -29,7 +29,21 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Categories')),
+      appBar: AppBar(
+  title: const Text(‘Categories’),
+  actions: [
+    IconButton(
+      icon: const Icon(Icons.info_outline),
+      onPressed: () => showAboutDialog(
+        context: context,
+        applicationName: ‘Recipe Explorer’,
+        applicationVersion: ‘1.0.0’,
+        children: const [Text(‘By Chetan Jaisi (2026991060) - Powered by TheMealDB API’)],
+      ),
+    ),
+  ],
+),
+
       body: FutureBuilder<List<Category>>(
         future: _future,
         builder: (context, snapshot) {
