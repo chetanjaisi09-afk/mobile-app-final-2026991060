@@ -15,7 +15,7 @@ class RecipeExplorerApp extends StatelessWidget {
     return MaterialApp(
       title: 'Recipe Explorer',
       debugShowCheckedModeBanner: false,
-      debugShowCheckedModeBanner: false,
+      
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.orange),
         useMaterial3: true,
