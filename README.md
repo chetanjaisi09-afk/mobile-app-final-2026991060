@@ -25,3 +25,4 @@ Recipe Explorer is a Flutter mobile application powered by TheMealDB API. Users 
 1. `flutter pub get`
 2. `flutter run`
 
+
